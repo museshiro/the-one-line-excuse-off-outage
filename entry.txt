@@ -1,0 +1,1 @@
+The health check kept paging, so I marked it healthy; the pager stopped, and twelve minutes later so did checkout.
